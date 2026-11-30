@@ -230,6 +230,7 @@ redirect_from:
             <p class="authors"><strong>Qianyi Chen</strong>, Bo Li</p>
             <div class="paper-links">
               <a href="/winner-curse/paper.pdf">Paper</a>
+              <a href="https://github.com/Cqyiiii/winner-curse">GitHub</a>
               <a href="/winner-curse/">Project Page</a>
             </div>
           </div>
