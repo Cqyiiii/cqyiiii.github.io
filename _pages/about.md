@@ -229,7 +229,8 @@ redirect_from:
             <h4>When the Winner’s Curse Protects: Exact Update Audits After LLM Model Selection</h4>
             <p class="authors"><strong>Qianyi Chen</strong>, Bo Li</p>
             <div class="paper-links">
-              <a href="/winner-curse/paper.pdf">Paper</a>
+              <a href="https://arxiv.org/abs/2611.41071">arXiv</a>
+              <a href="https://arxiv.org/html/2611.41071v1">HTML</a>
               <a href="https://github.com/Cqyiiii/when-winner-curse-protects">GitHub</a>
               <a href="/winner-curse/">Project Page</a>
             </div>

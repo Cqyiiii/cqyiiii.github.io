@@ -127,6 +127,14 @@ redirect_from:
             <p><a href="https://cqyiiii.github.io/tail-crc/">Project Page</a></p>
           </div>
         </div>
+        <div class="cv-entry">
+          <div class="cv-entry__meta">arXiv · 2026</div>
+          <div>
+            <h4><a href="https://arxiv.org/abs/2611.41071">When the Winner’s Curse Protects: Exact Update Audits After LLM Model Selection</a></h4>
+            <p><strong>Qianyi Chen</strong>, Bo Li</p>
+            <p><a href="https://cqyiiii.github.io/winner-curse/">Project Page</a> · <a href="https://arxiv.org/html/2611.41071v1">HTML</a></p>
+          </div>
+        </div>
       </section>
     </div>
   </section>
