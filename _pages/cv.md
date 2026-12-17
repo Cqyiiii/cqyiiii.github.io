@@ -100,11 +100,10 @@ redirect_from:
           </div>
         </div>
         <div class="cv-entry">
-          <div class="cv-entry__meta">Preprint · 2026</div>
+          <div class="cv-entry__meta">ICLR 2027</div>
           <div>
             <h4>How Synthetic Labels Improve Conformal Prediction: A Perspective on Conditional Coverage</h4>
             <p><strong>Qianyi Chen</strong>, Bo Li</p>
-            <p>Under review</p>
           </div>
         </div>
       </section>
@@ -112,7 +111,7 @@ redirect_from:
       <section class="cv-publication-group">
         <h3>Policy Learning, LLM Uncertainty Quantification, and Reasoning</h3>
         <div class="cv-entry">
-          <div class="cv-entry__meta">Preprint · 2025</div>
+          <div class="cv-entry__meta">ICLR 2027</div>
           <div>
             <h4>Practical Performative Policy Learning with Strategic Agents</h4>
             <p><strong>Qianyi Chen</strong>, Ying Chen, Bo Li</p>

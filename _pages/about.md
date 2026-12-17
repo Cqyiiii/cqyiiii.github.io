@@ -170,15 +170,15 @@ redirect_from:
             </div>
           </div>
         </article>
-        <article class="publication-item" data-type="working">
+        <article class="publication-item" data-type="conference">
           <div class="publication-item__meta">
-            <span class="venue">Preprint</span>
-            <span class="year">2026</span>
+            <span class="venue">ICLR</span>
+            <span class="year">2027</span>
           </div>
           <div class="publication-item__body">
             <h4>How Synthetic Labels Improve Conformal Prediction: A Perspective on Conditional Coverage</h4>
             <p class="authors"><strong>Qianyi Chen</strong>, Bo Li</p>
-            <p class="publication-item__venue">Under review</p>
+            <p class="publication-item__venue">The 15th International Conference on Learning Representations (ICLR 2027)</p>
             <div class="paper-links">
               <a href="https://arxiv.org/pdf/2609.33482v1">Paper</a>
               <a href="https://github.com/Cqyiiii/synthetic-label-conformal">Code</a>
@@ -189,15 +189,15 @@ redirect_from:
 
       <section class="publication-group">
         <h3>Policy Learning, LLM Uncertainty Quantification, and Reasoning</h3>
-        <article class="publication-item" data-type="working">
+        <article class="publication-item" data-type="conference">
           <div class="publication-item__meta">
-            <span class="venue">Preprint</span>
-            <span class="year">2025</span>
+            <span class="venue">ICLR</span>
+            <span class="year">2027</span>
           </div>
           <div class="publication-item__body">
             <h4>Practical Performative Policy Learning with Strategic Agents</h4>
             <p class="authors"><strong>Qianyi Chen</strong>, Ying Chen, Bo Li</p>
-            <p class="publication-item__venue">Under review · <em>Presented at INFORMS MSOM 2025, London</em></p>
+            <p class="publication-item__venue">The 15th International Conference on Learning Representations (ICLR 2027) · <em>Presented at INFORMS MSOM 2025, London</em></p>
             <div class="paper-links">
               <a href="https://arxiv.org/abs/2412.01344">arXiv</a>
               <a href="https://github.com/Cqyiiii/Practical-Performative-Policy-Learning-PPPL">Code</a>
